@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="it" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizzeria 3 Rose - Bologna | Menu Completo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Playfair+Display:ital,wght@0,900;1,900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .font-serif { font-family: 'Playfair Display', serif; }
+        .glass { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-900 leading-relaxed">
+
+    <!-- NAVBAR -->
+    <nav class="fixed w-full z-50 glass border-b border-stone-200 px-6 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex flex-col">
+                <span class="text-3xl font-serif font-black text-red-600 italic leading-none uppercase">3 Rose</span>
+                <span class="text-[10px] uppercase tracking-[0.3em] font-bold text-stone-500 italic">Bologna • Via Carissimi, 8</span>
+            </div>
+            <a href="tel:051472111" class="bg-red-600 text-white px-6 py-3 rounded-full font-black shadow-lg hover:scale-105 transition italic">
+                051 472 111
+            </a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="relative h-[30vh] flex items-center justify-center text-center text-white bg-stone-900 pt-20">
+        <div class="absolute inset-0 opacity-40 bg-[url('https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=2000')] bg-cover bg-center"></div>
+        <h1 class="relative z-10 text-5xl font-serif font-black italic uppercase">Menu Ufficiale</h1>
+    </section>
+
+    <!-- PIZZE (AUMENTATE DI 0,50€ SUL PREZZO SCONTATO) -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-3xl font-serif font-black italic mb-10 border-l-8 border-red-600 pl-4 uppercase">Le Nostre Pizze</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-4 text-sm">
+                <script>
+                    const pizze = [
+                        {n: "Margherita", d: "Pomodoro, mozzarella", p: "6.00"},
+                        {n: "Diavola", d: "Pomodoro, mozz, salamino piccante", p: "7.50"},
+                        {n: "Bufala", d: "Mozzarella di bufala a crudo, pomodoro", p: "7.50"},
+                        {n: "4 Stagioni", d: "Cotto, funghi, carciofi, salsiccia", p: "8.00"},
+                        {n: "Capricciosa", d: "Cotto, funghi, carciofi, olive, pom, mozz", p: "8.00"},
+                        {n: "3 Rose", d: "Cremosa, specialità della casa", p: "8.50"},
+                        {n: "Tartufo", d: "Crema di tartufo, mozzarella", p: "9.00"},
+                        {n: "Beppe", d: "Crema di zucca, salsiccia, mozz", p: "9.00"},
+                        {n: "Parmigiana", d: "Melanzane, cotto, grana, pom, mozz", p: "9.00"},
+                        {n: "Giada", d: "Ingredienti freschi e delicati", p: "9.00"},
+                        {n: "Sara", d: "Pomodorini, rucola, crudo, mozzarella", p: "9.50"},
+                        {n: "El Coco", d: "Sapore esotico, mix tropicale", p: "9.00"},
+                        {n: "Texano", d: "Salsiccia, cipolla, peperoni, fagioli", p: "9.00"},
+                        {n: "Estiva", d: "Pomodorini, basilico, mozz a crudo", p: "9.00"},
+                        {n: "Carbonara", d: "Pancetta, uovo, pepe, mozz", p: "8.50"},
+                        {n: "Kebab", d: "Carne kebab, mozzarella, insalata, salse", p: "8.50"},
+                        {n: "Pizza Nutella", d: "Base dolce alla Nutella", p: "7.50"},
+                        {n: "Napoli", d: "Acciughe, capperi, pom, mozz", p: "7.00"}
+                    ];
+                    pizze.forEach(p => {
+                        document.write(`<div class="border-b border-stone-100 pb-2 flex justify-between italic"><div><h3 class="font-black uppercase text-[12px]">${p.n}</h3><p class="text-[10px] text-stone-500 lowercase">${p.d}</p></div><span class="font-bold text-red-600 ml-2">€${p.p}</span></div>`);
+                    });
+                </script>
+            </div>
+        </div>
+    </section>
+
+    <!-- CALZONI (PREZZI PIENI) -->
+    <section class="py-16 bg-stone-900 text-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-3xl font-serif font-black italic mb-10 text-center uppercase">Calzoni Farciti</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-stone-800 p-6 rounded-2xl border border-white/5">
+                    <h3 class="font-bold italic uppercase">Classico</h3>
+                    <p class="text-xs text-stone-400 italic">Pomodoro, mozzarella, prosc. cotto</p>
+                    <p class="text-xl font-black text-red-500 mt-2">€7.00</p>
+                </div>
+                <div class="bg-stone-800 p-6 rounded-2xl border border-white/5">
+                    <h3 class="font-bold italic uppercase">Tortellaccio</h3>
+                    <p class="text-xs text-stone-400 italic">Pomodoro, mozzarella, spinaci, ricotta</p>
+                    <p class="text-xl font-black text-red-500 mt-2">€7.50</p>
+                </div>
+                <div class="bg-stone-800 p-6 rounded-2xl border border-white/5">
+                    <h3 class="font-bold italic uppercase">Farcito</h3>
+                    <p class="text-xs text-stone-400 italic">Pom, mozz, carciofi, cotto, funghi</p>
+                    <p class="text-xl font-black text-red-500 mt-2">€7.50</p>
+                </div>
+                <div class="bg-stone-800 p-6 rounded-2xl border border-white/5">
+                    <h3 class="font-bold italic uppercase">Tipico</h3>
+                    <p class="text-xs text-stone-400 italic">Pom, mozz, ricotta, salame piccante</p>
+                    <p class="text-xl font-black text-red-500 mt-2">€7.50</p>
+                </div>
+                <div class="bg-red-600 p-6 rounded-2xl lg:col-span-2">
+                    <h3 class="font-bold italic uppercase">Kati</h3>
+                    <p class="text-xs text-red-100 italic">Pomodoro, mozzarella, salsiccia, prosc. cotto</p>
+                    <p class="text-xl font-black text-white mt-2">€8.00</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PANINI 1-18 (PREZZI PIENI) -->
+    <section class="py-16 bg-stone-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-3xl font-serif font-black italic mb-10 uppercase text-center">I Panini Speciali</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                <script>
+                    const panini = [
+                        {id: 1, d: "Wurstel, senape, cipolla, mozz", p: "7.00"},
+                        {id: 2, d: "Mozz, melanzane, funghi", p: "7.00"},
+                        {id: 3, d: "Melanzane, cotto, mayo", p: "7.00"},
+                        {id: 4, d: "Melanzane, funghi, mayo", p: "7.00"},
+                        {id: 5, d: "Pom, mozz, rucola, mayo", p: "7.00"},
+                        {id: 6, d: "Cotto, uovo, mayo", p: "7.00"},
+                        {id: 7, d: "Mozz, cotto, peperoni, cipolla", p: "7.00"},
+                        {id: 8, d: "Mozzarella, crudo", p: "7.00"},
+                        {id: 9, d: "Pom, mozz, rucola, speck", p: "7.50"},
+                        {id: 10, d: "Pom, crudo, funghi, mozz", p: "7.50"},
+                        {id: 11, d: "Tonno, acciughe, funghi, mayo", p: "7.00"},
+                        {id: 12, d: "Gorgonzola, salame picc, grana", p: "7.00"},
+                        {id: 13, d: "Bufala, salame, patate al forno", p: "8.00"},
+                        {id: 14, d: "Pom. freschi, mozz, sale, olio", p: "7.00"},
+                        {id: 15, d: "Pomodorini, mozz, bresaola, rucola, grana", p: "8.00"},
+                        {id: 16, d: "Pom, mozz, cotoletta, rucola", p: "8.00"},
+                        {id: 17, d: "Pancetta, stracchino, cotto, pomodorini", p: "8.00"},
+                        {id: 18, d: "Mozz, scamorza, salsiccia, friarielli", p: "8.00"}
+                    ];
+                    panini.forEach(pan => {
+                        document.write(`<div class="bg-white p-4 rounded-xl border border-stone-200 shadow-sm italic flex justify-between items-center"><div class="pr-2"><h4 class="font-black text-red-600 text-[11px]">PANINO ${pan.id}</h4><p class="text-[9px] text-stone-500 uppercase leading-tight">${pan.d}</p></div><span class="font-bold text-xs">€${pan.p}</span></div>`);
+                    });
+                </script>
+            </div>
+        </div>
+    </section>
+
+    <!-- BEVANDE (PREZZI ORIGINALI) -->
+    <section class="py-16 bg-white">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="text-3xl font-serif font-black italic mb-10 text-center uppercase">Bevande</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-4 font-bold italic text-sm">
+                <div class="flex justify-between border-b pb-2"><span>Coca-Cola Lattina 330 Ml</span><span>€2.00</span></div>
+                <div class="flex justify-between border-b pb-2"><span>Coca-Cola Zero Lattina</span><span>€2.00</span></div>
+                <div class="flex justify-between border-b pb-2"><span>Fanta Lattina 330 Ml</span><span>€2.00</span></div>
+                <div class="flex justify-between border-b pb-2"><span>The Limone / Pesca</span><span>€2.50</span></div>
+                <div class="flex justify-between border-b pb-2"><span>Acqua Naturale 50 Cl</span><span>€1.00</span></div>
+                <div class="flex justify-between border-b pb-2"><span>Acqua Frizzante 50 Cl</span><span>€1.00</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-stone-900 text-white py-12 text-center">
+        <p class="text-2xl font-serif font-black italic text-red-500 uppercase">3 Rose Bologna</p>
+        <p class="text-white text-2xl font-black mt-4">ORDINA: 051 472 111</p>
+        <p class="text-stone-500 text-xs mt-2 italic uppercase">Via Gian Giacomo Carissimi, 8</p>
+    </footer>
+
+</body>
+</html>
